@@ -8,10 +8,14 @@ This tool can do job command line as well as the GUI(Swing). Simply download the
 To use this tool command line use following command 
 
 ``java -jar jarusageclt.jar -src.dir <java_source_folder> -jar.file <jarfile location>``
-<br>Output follows.</br><br>
+<br>Output follows.</br>
+<br>
+
 Started Searching <br>
 Java Source Folder:-\dev-teamsite\main\javautils\src\javautil\sharedutils<br>
-
+Jar File:-\workspace\libraries\jars\commons-lang3-3.8.1.jar<br>
+Collecting Files from Source - Keep Patience<br>
+-------<br>
 Total Files are 175 Total Time taken  214 miliseconds <br>
 Usage of class: org.apache.commons.lang3.StringUtils follows.<br>
 10: "org.apache.commons.lang3.StringUtils" is found in c:\dev-teamsite\main\javautils\src\javautil\sharedutils\com\interwoven\sharedutils100\http\BaseRequestBuilder.java<br>
@@ -40,4 +44,3 @@ Usage of class:org.apache.commons.lang3.StringUtils ends.<br>
 ++++++++++++++++++++++++++++++++++++++++++++++++++<br>
 Search Completed for 175 in 1676 miliseconds<br>
 Total time Consumed  1890 miliseconds<br>
-
