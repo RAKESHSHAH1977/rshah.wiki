@@ -1,0 +1,8 @@
+## Introduction 
+This tools is designed with an idea of finding usage of the jar in the source code. F
+For e.g. soap.jar is now deprecated jar and we want to update with the latest version of the jar. Now the first doubt comes, how to ensure things will work fine after updating the jar. So we need to identify the usage of each class and its method in the source code. This tool precisely does the job. 
+## How to use
+This tool can do job command line as well as the GUI(Swing). Simply download the latest jar and executes following command 
+java -jar jarusage.jar 
+It will pop up following User Interface.
+
