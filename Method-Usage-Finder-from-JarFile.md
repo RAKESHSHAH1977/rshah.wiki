@@ -9,6 +9,9 @@ To use this tool command line use following command
 
 ``java -jar jarusageclt.jar -src.dir <java_source_folder> -jar.file <jarfile location>``
 <br>Output follows.</br><br>
+Started Searching <br>
+Java Source Folder:-\dev-teamsite\main\javautils\src\javautil\sharedutils<br>
+
 Total Files are 175 Total Time taken  214 miliseconds <br>
 Usage of class: org.apache.commons.lang3.StringUtils follows.<br>
 10: "org.apache.commons.lang3.StringUtils" is found in c:\dev-teamsite\main\javautils\src\javautil\sharedutils\com\interwoven\sharedutils100\http\BaseRequestBuilder.java<br>
