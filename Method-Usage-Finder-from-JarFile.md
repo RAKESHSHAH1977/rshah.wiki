@@ -12,7 +12,7 @@ To use this tool command line use following command
 Both execution prints following output for reference. 
 
 ***
-``
+
 Started Searching...
 Java Source Folder:- c:\dev-teamsite\main\javautils\src\javautil\sharedutils
 Jar File:- c:\workspace\libraries\jars\commons-lang3-3.8.1.jar
@@ -45,4 +45,4 @@ Usage of class:org.apache.commons.lang3.StringUtils ends.
         Method usage of org.apache.commons.lang3.StringUtils ends.
 ++++++++++++++++++++++++++++++++++++++++++++++++++
 Search Completed for 175 in 1676 miliseconds
-Total time Consumed  1890 miliseconds ``
+Total time Consumed  1890 miliseconds
