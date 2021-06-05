@@ -8,5 +8,6 @@ This tool can do job command line as well as the GUI(Swing). Simply download the
 To use this tool command line use following command 
 
 ``java -jar jarusageclt.jar -src.dir <java_source_folder> -jar.file <jarfile location>``
-Output follows. 
+
+<br>Output follows. 
 
