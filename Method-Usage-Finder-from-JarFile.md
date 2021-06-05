@@ -12,10 +12,10 @@ To use this tool command line use following command
 Both execution prints following output for reference. 
 ---------------------------------------------------------------------------------------------
 
-``Started Searching...
+``Started Searching
 Java Source Folder:- c:\dev-teamsite\main\javautils\src\javautil\sharedutils
 Jar File:- c:\workspace\libraries\jars\commons-lang3-3.8.1.jar
-Collecting Files from Source - Keep Patience...
+Collecting Files from Source - Keep Patience
 -------
 Total Files are 175 Total Time taken  214 miliseconds
 Usage of class: org.apache.commons.lang3.StringUtils follows.
